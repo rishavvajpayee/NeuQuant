@@ -17,8 +17,21 @@ A comprehensive command-line tool for quantizing models with multiple quantizati
 
 ## Installation
 
+- using pip
 ```bash
-pip install -r requirements.txt
+pip install -e .
+```
+
+- using uv
+```bash
+uv sync
+```
+
+once dependencies are installed run .
+```bash
+source venv/bin/activate  # macOS | linux
+or
+.\venv\Scripts\activate.bat # windows
 ```
 
 ## Usage
